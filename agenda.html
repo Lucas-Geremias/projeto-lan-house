@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="pt-br" data-theme="neon">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agendar | Play House</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="main.js"></script>
+</head>
+<body class="page-shell">
+  <header class="site-header">
+    <div class="site-nav">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="imgs/logo.jpeg" alt="Play House" />
+        <span class="brand-title"><span class="name">Play House</span><span class="tagline">Agende sua sessão</span></span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Início</a>
+        <a href="agenda.html" class="active">Agendar</a>
+        <a href="campeonatos.html">Campeonatos</a>
+        <a href="live-stream.html">Live</a>
+        <a href="login.html">Login</a>
+      </div>
+</div>
+  </header>
+
+  <main>
+    <section class="section" style="padding: 56px 24px 40px;">
+      <div class="grid-2" style="align-items: start; gap: 32px;">
+        <div>
+          <span class="badge">Reservas</span>
+          <h1 class="section-title">Agende a sua partida na Play House</h1>
+          <p class="section-copy">Escolha o console, o jogo e o horário ideal para jogar com seus amigos em uma experiência premium. Sua reserva fica salva no navegador e aparece imediatamente na lista de agendamentos.</p>
+
+          <div class="card tile-list" style="margin-top: 24px;">
+            <div class="tile">
+              <strong>Traga sua equipe</strong>
+              <p>Reserve máquinas múltiplas e jogue em grupo com conforto e suporte técnico no local.</p>
+            </div>
+            <div class="tile">
+              <strong>Horários flexíveis</strong>
+              <p>Agendamentos a partir de 1 hora com opções de 2, 3 ou 4 horas.</p>
+            </div>
+            <div class="tile">
+              <strong>Consoles clássicos e modernos</strong>
+              <p>PC Gamer, Xbox, PlayStation e retro gamer em um só lugar.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card form-card form-panel">
+          <span class="badge">Nova reserva</span>
+          <h2 class="form-title">Agendar sessão</h2>
+          <p class="form-note">Complete os campos abaixo, confirme e acompanhe seus próximos horários.</p>
+
+          <form id="agendaForm" onsubmit="return false;">
+            <div class="form-grid">
+              <div class="input-group">
+                <label class="input-label" for="console">Console</label>
+                <select class="input-field" id="console" name="console" required>
+                  <option value="">Escolha o Console</option>
+                  <option value="Atari">Atari</option>
+                  <option value="ps1">PlayStation 1</option>
+                  <option value="ps2">PlayStation 2</option>
+                  <option value="ps3">PlayStation 3</option>
+                  <option value="ps4">PlayStation 4</option>
+                  <option value="ps5">PlayStation 5</option>
+                  <option value="xbox360">Xbox 360</option>
+                  <option value="pc">PC Gamer</option>
+                  <option value="psp">PSP</option>
+                </select>
+              </div>
+
+              <div class="input-group">
+                <label class="input-label" for="jogo">Jogo</label>
+                <select class="input-field" id="jogo" name="jogo" required>
+                  <option value="">Escolha o Jogo</option>
+                </select>
+              </div>
+
+              <div class="input-group">
+                <label class="input-label" for="data">Data</label>
+                <input class="input-field" id="data" name="data" type="date" required />
+              </div>
+
+              <div class="input-group">
+                <label class="input-label" for="hora">Horário</label>
+                <input class="input-field" id="hora" name="hora" type="time" required />
+              </div>
+
+              <div class="input-group">
+                <label class="input-label" for="duracao">Duração</label>
+                <select class="input-field" id="duracao" name="duracao">
+                  <option value="1h">1 hora</option>
+                  <option value="2h">2 horas</option>
+                  <option value="3h">3 horas</option>
+                  <option value="4h">4 horas</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-actions" style="margin-top: 8px;">
+              <button class="button-primary" type="submit">Confirmar reserva</button>
+              <button class="button-secondary" type="reset">Limpar</button>
+            </div>
+          </form>
+
+          <div id="resposta" class="msg" role="status" aria-live="polite" style="margin-top: 18px;"></div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top: 32px;">
+        <h2 class="section-card-title">Seus agendamentos</h2>
+        <p class="form-note">Veja seus horários reservados e exclua agendamentos que não desejar manter.</p>
+
+        <ul id="lista-agendamentos" class="data-table" style="list-style:none; padding:0; margin:0;"></ul>
+      </div>
+    </section>
+  </main>
+
+  <script src="agenda.js"></script>
+</body>
+</html>

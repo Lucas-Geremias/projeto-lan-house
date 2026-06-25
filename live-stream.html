@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="pt-br" data-theme="neon">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Live Streaming | Play House</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="main.js"></script>
+</head>
+<body class="page-shell">
+  <header class="site-header">
+    <div class="site-nav">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="imgs/logo.jpeg" alt="Play House" />
+        <span class="brand-title"><span class="name">Play House</span><span class="tagline">Ao vivo agora</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a class="nav-link" href="dashboard.html">Dashboard</a>
+        <a class="nav-link" href="campeonatos.html">Campeonatos</a>
+        <a class="nav-link active" href="live-stream.html">Live</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="cta-link" href="perfil.html">Perfil</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="section-title">
+        <div>
+          <span class="badge">Transmissão</span>
+          <h2>Live oficial da LAN House</h2>
+          <p>Acompanhe as partidas em tempo real, veja as estatísticas e participe do chat.</p>
+        </div>
+        <a class="button-secondary" href="campeonatos.html">Ver torneios</a>
+      </div>
+
+      <div class="grid-2">
+        <article class="card hero-frame" style="padding: 0;">
+          <div class="hero-player">
+            <iframe class="player-screen" src="live.html" title="Player ao vivo" allowfullscreen></iframe>
+            <div class="player-overlay">
+              <span class="player-chip">AO VIVO: FPS 5v5 Elite</span>
+              <span class="player-chip">1.2K espectadores</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <p class="section-card-title">Próximas partidas</p>
+          <div class="tile-list">
+            <div class="tile"><strong>Team Alpha x Nova Squad</strong><p>Em 18 min · Transmissão principal</p></div>
+            <div class="tile"><strong>Ghost Force x Pixel Storm</strong><p>Em 45 min · Canal B</p></div>
+            <div class="tile"><strong>Semifinal</strong><p>Team Alpha vs ganador do grupo C</p></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="grid-2" style="margin-top: 24px; gap: 28px;">
+        <article class="card">
+          <p class="section-card-title">Estatísticas em tempo real</p>
+          <div class="grid-2" style="gap: 16px;">
+            <div class="tile"><strong>Eliminações</strong><p>128</p></div>
+            <div class="tile"><strong>Assistências</strong><p>54</p></div>
+            <div class="tile"><strong>Mapas jogados</strong><p>3</p></div>
+            <div class="tile"><strong>Tempo de transmissão</strong><p>1h 20m</p></div>
+          </div>
+        </article>
+
+        <article class="player-watch-card">
+          <a href="live.html">
+            <img src="imgs/games/codbo.png" alt="Assista a live do jogo Cod" />
+            <div class="player-watch-copy">
+              <h3>Assista agora</h3>
+              <p>Clique para abrir a transmissão ao vivo e entrar na partida em tempo real.</p>
+            </div>
+          </a>
+        </article>
+      </div>
+
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <p class="footer-title">Play House</p>
+        <p class="footer-copy">A próxima geração de streaming gamer ao vivo.</p>
+      </div>
+      <div>
+        <p class="footer-title">Navegação</p>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="campeonatos.html">Campeonatos</a>
+          <a href="faq.html">FAQ</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

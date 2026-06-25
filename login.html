@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-br" data-theme="neon">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login | Play House</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="main.js"></script>
+</head>
+<body class="page-shell">
+  <header class="site-header">
+    <div class="site-nav">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="imgs/logo.jpeg" alt="Play House" />
+        <span class="brand-title"><span class="name">Play House</span><span class="tagline">Entre na plataforma</span></span>
+      </a>
+      <div class="nav-actions">
+</div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" style="max-width: 680px; margin: 0 auto;">
+      <div class="card form-card">
+        <span class="badge">Autenticação</span>
+        <h2 class="form-title">Acesse sua conta gamer</h2>
+        <p class="form-note">Use seu e-mail ou nickname para entrar e gerenciar reservas, torneios e streaming.</p>
+
+        <div class="social-row">
+          <button class="social-button" type="button">Entrar com Google</button>
+          <button class="social-button" type="button">Entrar com Discord</button>
+          <button class="social-button" type="button">Entrar com Twitch</button>
+        </div>
+
+        <div class="card-line"></div>
+
+        <div class="form-panel">
+          <div class="input-group">
+            <label class="input-label" for="login">Usuário ou e-mail</label>
+            <input class="input-field" id="login" type="text" autocomplete="username" placeholder="seu@email.com ou gamerID" />
+          </div>
+          <div class="input-group">
+            <label class="input-label" for="senha">Senha</label>
+            <input class="input-field" id="senha" type="password" autocomplete="current-password" placeholder="••••••••" />
+          </div>
+          <div class="form-actions">
+            <button class="button-primary" type="button" onclick="fazerLogin()">Entrar</button>
+            <a class="button-secondary" href="recuperar-senha.html">Esqueci a senha</a>
+          </div>
+          <p class="form-help">Ainda não tem conta? <a href="cadastro.html">Crie sua conta agora</a>.</p>
+        </div>
+
+        <div id="msg" class="msg" role="status" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="login.js"></script>
+</body>
+</html>
+

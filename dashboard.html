@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="pt-br" data-theme="neon">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard | Play House</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="main.js"></script>
+</head>
+<body class="page-shell">
+  <header class="site-header">
+    <div class="site-nav">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="imgs/logo.jpeg" alt="Play House" />
+        <span class="brand-title"><span class="name">Play House</span><span class="tagline">eSports & LAN House</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="agenda.html">Agendar</a>
+        <a class="nav-link" href="campeonatos.html">Campeonatos</a>
+        <a class="nav-link" href="live-stream.html">Live</a>
+        <a class="nav-link" href="faq.html">Ajuda</a>
+      </nav>
+      <div class="nav-actions">
+<a class="cta-link" href="perfil.html">Meu Perfil</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="section-title">
+        <div>
+          <span class="badge">Área do Jogador</span>
+          <h2>Bem-vindo de volta, <strong>Cadete</strong></h2>
+          <p>Gerencie suas reservas, torneios, conquistas e saldo em um painel feito para quem vive o universo gamer.</p>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <article class="card highlight-card">
+          <div class="card-content">
+            <p class="section-card-title">Saldo Gamer</p>
+            <strong>R$ 248,50</strong>
+            <p class="form-help">Use o saldo para reservar horas, comprar ingressos ou ativar bônus de campeonatos.</p>
+            <div class="list-inline" style="margin-top:18px; gap: 12px;">
+              <a class="button-primary" href="pagamento.html">Adicionar Créditos</a>
+              <span class="badge-pill">Carteira ativa</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <p class="section-card-title">Ações rápidas</p>
+          <div class="tile-list">
+            <div class="tile"><strong>Agendar PC</strong><p>Escolha hora, equipamento e confirme em poucos segundos.</p></div>
+            <div class="tile"><strong>Entrar em torneio</strong><p>Veja inscrições abertas e inscreva-se nos melhores eventos.</p></div>
+            <div class="tile"><strong>Assistir live</strong><p>Acesse a transmissão oficial e acompanhe o chat em tempo real.</p></div>
+            <div class="tile"><strong>Ver conquistas</strong><p>Complete missões e desbloqueie recompensas exclusivas.</p></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="grid-3" style="margin-top: 24px;">
+        <article class="card">
+          <p class="section-card-title">Reservas em andamento</p>
+          <table class="data-table">
+            <thead><tr><th>Equipamento</th><th>Data</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr><td>PC Gamer RTX</td><td>28 Jun · 18:00</td><td><span class="status-chip status-chip--success">Confirmada</span></td></tr>
+              <tr><td>Cabine VIP</td><td>30 Jun · 14:00</td><td><span class="status-chip status-chip--warning">Pendente</span></td></tr>
+              <tr><td>Console PS5</td><td>02 Jul · 20:00</td><td><span class="status-chip status-chip--success">Confirmada</span></td></tr>
+            </tbody>
+          </table>
+        </article>
+
+        <article class="card">
+          <p class="section-card-title">Próximos torneios</p>
+          <div class="tile-list">
+            <div class="tile"><strong>Battle Royale Night</strong><p>04 Jul · 20:00 · Inscrições abertas</p></div>
+            <div class="tile"><strong>Campeonato FPS 5v5</strong><p>09 Jul · Premiação R$ 3.000</p></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <p class="section-card-title">Ranking</p>
+          <div class="tile-list">
+            <div class="tile"><strong>#4 — Lendário</strong><p>1.256 pontos · 18 vitórias</p></div>
+            <div class="tile"><strong>#1 — Hoje</strong><p>+64 pontos em partidas recentes</p></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-title">
+        <div>
+          <span class="badge">Desempenho</span>
+          <h2>Meu histórico</h2>
+          <p>Resumo das últimas reservas, torneios e conquistas.</p>
+        </div>
+      </div>
+
+      <div class="card card-grid">
+        <table class="data-table">
+          <thead><tr><th>Evento</th><th>Tipo</th><th>Resultado</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td>Battle Royale Night</td><td>Campeonato</td><td>Top 8</td><td><span class="status-chip status-chip--success">Concluído</span></td></tr>
+            <tr><td>Pacote 2h PC</td><td>Reserva</td><td>Usado</td><td><span class="status-chip status-chip--success">Finalizado</span></td></tr>
+            <tr><td>Desafio Rank</td><td>Desafio</td><td>Vencido</td><td><span class="status-chip status-chip--success">Concluído</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <p class="footer-title">Play House</p>
+        <p class="footer-copy">Painel criado para usuários gamers que querem reservar, competir e assistir ao vivo com elegância.</p>
+      </div>
+      <div>
+        <p class="footer-title">Links rápidos</p>
+        <div class="footer-links">
+          <a href="perfil.html">Perfil</a>
+          <a href="agenda.html">Agendar</a>
+          <a href="campeonatos.html">Campeonatos</a>
+          <a href="live-stream.html">Live</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

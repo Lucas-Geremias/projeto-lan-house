@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="pt-br" data-theme="neon">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Perfil | Play House</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="main.js"></script>
+</head>
+<body class="page-shell">
+  <header class="site-header">
+    <div class="site-nav">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="imgs/logo.jpeg" alt="Play House" />
+        <span class="brand-title"><span class="name">Play House</span><span class="tagline">Perfil do jogador</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a class="nav-link" href="dashboard.html">Dashboard</a>
+        <a class="nav-link" href="agenda.html">Agendar</a>
+        <a class="nav-link" href="campeonatos.html">Campeonatos</a>
+      </nav>
+      <div class="nav-actions">
+<a class="cta-link" href="login.html">Sair</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="section-title">
+        <div>
+          <span class="badge">Configurações</span>
+          <h2>Dados do usuário</h2>
+          <p>Edite seu perfil, altere segurança e atualize preferências.</p>
+        </div>
+      </div>
+      <div class="grid-2">
+        <article class="card form-card">
+          <p class="section-card-title">Informações pessoais</p>
+          <div class="form-panel">
+            <div class="input-group">
+              <label class="input-label" for="fullName">Nome completo</label>
+              <input class="input-field" id="fullName" type="text" value="Lucas Gamer" />
+            </div>
+            <div class="input-group">
+              <label class="input-label" for="nickname">Nickname</label>
+              <input class="input-field" id="nickname" type="text" value="PowerBlade" />
+            </div>
+            <div class="input-group">
+              <label class="input-label" for="email">E-mail</label>
+              <input class="input-field" id="email" type="email" value="lucas@example.com" />
+            </div>
+            <div class="input-group">
+              <label class="input-label" for="phone">Telefone</label>
+              <input class="input-field" id="phone" type="tel" value="(11) 99999-9999" />
+            </div>
+            <div class="form-actions">
+              <button class="button-primary">Salvar perfil</button>
+              <a class="button-secondary" href="recuperar-senha.html">Alterar senha</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <p class="section-card-title">Segurança e autenticação</p>
+          <div class="tile-list">
+            <div class="tile"><strong>Verificação de e-mail</strong><p>Seu e-mail está verificado.<br>Verifique novamente para fortalecer a conta.</p></div>
+            <div class="tile"><strong>Login social</strong><p>Google, Discord e Twitch prontos para conexão futura.</p></div>
+            <div class="tile"><strong>Autenticação 2FA</strong><p>Recomendado para segurança máxima.</p></div>
+          </div>
+        </article>
+      </div>
+
+      <article class="card" style="margin-top: 24px;">
+        <p class="section-card-title">Preferências</p>
+        <div class="list-inline" style="gap: 14px;">
+          <span class="badge-pill">Tema Dark</span>
+          <span class="badge-pill">Notificações ativas</span>
+          <span class="badge-pill">E-mail marketing</span>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <p class="footer-title">Play House</p>
+        <p class="footer-copy">Gerencie sua conta gamer com o visual moderno e premium da nossa plataforma.</p>
+      </div>
+      <div>
+        <p class="footer-title">Central</p>
+        <div class="footer-links">
+          <a href="dashboard.html">Dashboard</a>
+          <a href="perfil.html">Perfil</a>
+          <a href="faq.html">FAQ</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
